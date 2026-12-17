@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dominic Hartman's Home Page</title>
+<meta name="description" content="Resume of Dominic Hartman, Cyber Security Engineer.">
+<style>
+  :root { color-scheme: dark; }
+  body {
+    margin: 0;
+    padding: 20px 10px;
+    color: #b8e6b8;
+    font: 15px/1.5 "Courier New", Courier, monospace;
+    /* tiled starfield */
+    background-color: #000;
+    background-image:
+      radial-gradient(#0f0 1px, transparent 1.5px),
+      radial-gradient(#080 1px, transparent 1.5px),
+      radial-gradient(#999 1px, transparent 1.5px);
+    background-size: 110px 130px, 70px 90px, 190px 170px;
+    background-position: 0 0, 35px 50px, 80px 20px;
+  }
+  .page {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 16px;
+    background: #0a0f0a;
+    border: 4px outset #3c5c3c;
+  }
+  header, footer { text-align: center; }
+  h1 {
+    margin: 0;
+    color: #00ff00;
+    font-size: 36px;
+    line-height: 1.2;
+    text-shadow: 3px 3px #005500;
+  }
+  /* blinking cursor, in memory of the blink tag */
+  h1::after { content: "_"; animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { h1::after { animation: none; } }
+  h2 {
+    margin: 24px 0 12px;
+    padding: 3px 8px;
+    background: #004400;
+    border: 2px outset #008800;
+    color: #00ff00;
+    font-size: 18px;
+  }
+  h2::before { content: "C:\\> "; }
+  h3 { margin: 16px 0 0; color: #fff; font-size: 17px; }
+  p { margin: 4px 0 8px; }
+  ul { margin: 4px 0 12px; padding-left: 28px; list-style: square; }
+  li::marker { color: #00ff00; }
+  a { color: #00ffff; overflow-wrap: anywhere; }
+  a:visited { color: #ff66ff; }
+  a:hover { background: #00ff00; color: #000; }
+  a:active { color: #ff0000; }
+  .date { color: #ffcc00; }
+  .divider {
+    height: 4px;
+    margin: 14px 0;
+    border: 0;
+    background: linear-gradient(to right, #003300, #00ff00, #003300);
+  }
+  footer { font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <h1>Dominic Hartman</h1>
+    <p><b>Cyber Security Engineer</b></p>
+    <p>
+      [&nbsp;<a href="mailto:domhdev@gmail.com">E-mail me</a>&nbsp;]
+      [&nbsp;<a href="https://www.linkedin.com/in/dominic-hartman/">LinkedIn</a>&nbsp;]
+      [&nbsp;<a href="https://github.com/Dooominic/">Github</a>&nbsp;]
+    </p>
+    <hr class="divider">
+  </header>
+
+  <main>
+    <h2>About Me</h2>
+    <p>Cyber Security Engineer well grounded in computer science and software technology. Looking to pivot into incident response roles.</p>
+
+    <h2>Work Experience</h2>
+
+    <h3>Offensive Security Associate</h3>
+    <p>Optus, <i class="date">Jan 2024 - April 2026</i></p>
+    <ul>
+      <li>Conducted penetration tests on Optus network infrastructure and in-house developed applications</li>
+      <li>Delivered 36 security risk assessments and advised on security controls which were implemented</li>
+      <li>Optimised the offsec team's workflow through scripting and championing changes in ITSM processes</li>
+    </ul>
+
+    <h3>Cyber Security Intern</h3>
+    <p>Macquarie University, <i class="date">Sept 2022 - Jan 2024</i></p>
+    <ul>
+      <li>Responded to incidents using Microsoft Defender</li>
+      <li>Discovered high risk vulnerabilities through penetration testing</li>
+      <li>Wrote custom hacking tools through Python/shell scripting</li>
+      <li>Led a team of twenty students to deliver Hack Mac</li>
+    </ul>
+
+    <h3>SOC Engineer - Tier 1</h3>
+    <p>Macquarie Telecom Group, <i class="date">Feb 2022 - Sept 2022</i></p>
+    <ul>
+      <li>Security event analysis</li>
+      <li>SIEM use case tuning and creation</li>
+      <li>Creating learning materials for the grad program</li>
+      <li>Assisting customers with incident response</li>
+    </ul>
+
+    <h2>Expertise</h2>
+    <ul>
+      <li>Penetration Testing</li>
+      <li>Active Directory</li>
+      <li>Linux</li>
+      <li>Scripting / Programming</li>
+    </ul>
+
+    <h2>Education</h2>
+    <h3>Bachelor of Information Technology</h3>
+    <p>Macquarie University, <i class="date">2020 - 2023</i><br>
+    Major in Software Technology</p>
+
+    <h2>Other Achievements</h2>
+
+    <h3>MQCybersec - Team Leader</h3>
+    <p><i class="date">July 2022 - Jan 2024</i></p>
+    <p>MQCybersec is a CTF team of computing students at Macquarie Uni passionate about cyber security. We came first in Australia in the HTB uni CTF in 2023. <a href="https://ctftime.org/team/112620">Here is our CTFtime page</a>.</p>
+
+    <h3>Certified Ethical Hacker</h3>
+    <p>Validates hands-on skills in finding and fixing security gaps. Covers footprinting, scanning, exploitation, post-exploitation, and reporting, aligned to real attacker tactics and common tools.</p>
+
+    <h3>CompTIA Security+</h3>
+    <p>Earned my Security+ certification, building a strong foundation across core cyber security domains.</p>
+  </main>
+
+  <footer>
+    <hr class="divider">
+    <p><i>Best viewed in Netscape Navigator at 800x600</i></p>
+  </footer>
+
+</div>
+</body>
+</html>
